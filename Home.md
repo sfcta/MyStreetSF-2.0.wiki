@@ -1,4 +1,5 @@
-# MyStreet SF "2" -- an update to the MyStreet web map
+# MyStreet SF "2" 
+The big update to the SFCTA "MyStreet SF" web map
 
 ### Development: Meeting Notes
 
