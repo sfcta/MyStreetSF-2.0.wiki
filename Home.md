@@ -2,5 +2,6 @@
 
 ### Development: Meeting Notes
 
-- [[January 03, 2018|Project Meeting 2018.01.03]]
+- [[Project Meeting 2018.01.08]]
+- [[Project Meeting 2018.01.03]]
 
