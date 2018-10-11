@@ -37,9 +37,11 @@ With that edit completed, you should now be able to run the script.
    git push   
    ```
 
-6. And finally, deploy the site
+6. And finally, deploy the site. Note the '--force docs' is required, because we set Git up to deliberately ignore the built-site folder 'docs'. You have to --force it to really really push the built files to the live site. Only do this if you mean it! ;-) 
    ```bash
-   npm run deploy
+   npm run build
+   git add --force docs
+   git push
    ```
 
 That was fun!
