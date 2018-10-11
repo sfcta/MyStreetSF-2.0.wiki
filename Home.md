@@ -2,10 +2,10 @@
 
 The big update to the SFCTA "MyStreet SF" web map. These pages document the process for building and updating the MyStreetSF site.
 
+- [Server Notes](https://github.com/sfcta/MyStreetSF-2.0/wiki/Server-notes)
 - [How to build MystreetSF](https://github.com/sfcta/MyStreetSF-2.0/wiki/How-to-build-MyStreetSF)
 - [How to modify the site](https://github.com/sfcta/MyStreetSF-2.0/wiki/How-to-modify-the-site)
 - [Updating project thumbnails](https://github.com/sfcta/MyStreetSF-2.0/wiki/Updating-project-image-thumbnails)
-- [Server Notes](https://github.com/sfcta/MyStreetSF-2.0/wiki/Server-notes)
 
 ### Development: Meeting Notes
 
