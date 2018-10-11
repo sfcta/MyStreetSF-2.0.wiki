@@ -13,13 +13,13 @@ During development, there were many hiccups between the two systems, so hopefull
    - `import-portal-data.sql` attempts to convert and import that CSV data into the Postgres database. If it fails, it is not *supposed to* delete the entire database. But sometimes that happened. 😭 
 
 - If you make any changes to either of those two scripts, you must copy them to the API server for them to take effect, e.g:
-   - `scp fetch-portal-data.sh administrator@api.sfcta.org:`
+   - `scp fetch-portal-data.sh administrator@api.sfcta.org:`   *--that trailing colon is mandatory!*
 
 ## Geoserver/API Server
 
 The SFCTA geoserver is used for more than just this project. Be extremely careful with any and all changes to its configuration.
 
-All data for this project is located in the `mystreet_sf` namespace. There should be no reason to muck with that. If you want to make changes to the table structure, my recommendation is that you make those changes **in the portal** instead, and then modify `scripts/import-portal-data.sql` instead. 
+All data for this project is located in the `mystreet_sf` namespace. There should be no reason to muck with that. If you want to make changes to the table structure, my recommendation is that you make those changes **in the portal** instead, and then modify `scripts/import-portal-data.sql` accordingly. 
 
 ## Web hosting
 
