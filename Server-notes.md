@@ -21,6 +21,24 @@ The SFCTA geoserver is used for more than just this project. Be extremely carefu
 
 All data for this project is located in the `mystreet_sf` namespace. There should be no reason to muck with that. If you want to make changes to the table structure, my recommendation is that you make those changes **in the portal** instead, and then modify `scripts/import-portal-data.sql` instead. 
 
+## Web hosting
+
+We are using Github for free web hosting. The MyStreetSF-2.0 repository (which you are currently in) includes a `docs/` folder, the contents of which Github publishes to https://mystreetsf.sfcta.org. 
+
+- Github hosting settings are at [Project Settings](https://github.com/sfcta/MyStreetSF-2.0/settings), just scroll down to **Github Pages**
+- Chien set up a `CNAME` DNS record which points the subdomain mystreetsf.sfcta.org to GitHub, following these instructions from Github: [Setting up a custom subdomain](https://help.github.com/articles/setting-up-a-custom-subdomain/)
+- **By default, changes in the `/docs' folder do not get pushed to live!** I set this up on purpose so that you can modify the code, test your changes out locally, and even push those code changes to Github, without affecting the live site. To **actually push changes** to the live site, you must run the following commands:
+   ```bash
+   cd ~/MyStreetSF-2.0
+   npm run build
+   git add .
+   git add --force docs
+   git commit -m "my commit message -- pushing to live!"
+   git push
+   ```
+
+Note that for development, we used [Surge](https://surge.sh) instead of Github because it is easy and free. But Surge asks for money for https: on a subdomain, so we are doing the live hosting on Github.
+
 
 
 
