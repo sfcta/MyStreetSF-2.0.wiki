@@ -14,7 +14,7 @@ Note that the site queries the SFCTA geodatabase for all of its data: every proj
    ```
 4. Download all the required Node packages. This step takes several minutes:
     ```bash
-    cd MyStreetSF-2.0.git
+    cd MyStreetSF-2.0
     npm install
     ```
 
