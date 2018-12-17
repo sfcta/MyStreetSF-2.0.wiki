@@ -14,7 +14,7 @@ The root folder of the project contains config files for the following pieces of
 |`.editorconfig`|editor settings|
 |`.eslintignore`|similar to .gitignore, this lists folders and files which should be ignored by the ESLint code linter. A linter finds code that may or may not be wrong but is *likely* to be wrong. Think of that like compiler warnings. ESLint helps us write good code.|
 |`.eslintrc.js`|Settings for ESLint, which runs automatically whenever source code is saved or built. ESLint helps find possible bugs. The settings are mostly standard and encourage good javascript style.
-|`.gitattributes'| makes sure that source files always have LF line endings
+|`.gitattributes`| makes sure that source files always have LF line endings
 |`.gitignore`|folders to ignore when checking into Git
 |`.postcssrc.js`|Do not edit. Vue uses settings in this file to process the CSS in Vue Component files.
 |`.prettierrc.js`|Settings for Prettier code style enforcer. Prettier runs on save in VS Code, making sure that things like line indentation, bracket placement, semicolons, etc, are always in exactly the same format across all files, no matter who wrote them. Eliminates fights about coding style. Do not edit.
