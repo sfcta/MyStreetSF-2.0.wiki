@@ -1,3 +1,8 @@
+# Project Structure and Technologies Used
+
+*Jump to:* [Vue components](#vue-component-syntax) - [Project folder structure](#project-folder-structure) - [Pug template language](#pug-template-language)
+
+---
 MyStreetSF uses the [Vue CLI](https://cli.vuejs.org/) project build system, which drastically simplifies the dependency management and weird moving parts in the javascript ecosystem. 
 
 Vue CLI provides automatic configuration of all of the build plumbing: webpack, postcss, babel, vue, linting, everything. It puts the configuration in several small `.config` files in the root of the project. Generally, once it is set up you don't need to change anything.
