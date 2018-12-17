@@ -6,16 +6,18 @@ Vue CLI provides automatic configuration of all of the build plumbing: webpack, 
 
 The root folder of the project contains config files for the following pieces of build infrastructure:
 
-- `package.json` - The main NPM config file. Just like Prospector, MyStreet uses NPM to manage all of the subcomponents. This file lists the available command line scripts such as `npm run dev` to build and start a local development server, for example. It also lists all the NPM libraries required to build MyStreet. Edit this file to add/modify NPM libraries or run scripts.
-- `package-lock.json` - The libraries in NPM get updated constantly; this file lists the specific versions used to build MyStreet, so that rebuilding from scratch will pull the same (old) versions, ensuring reproducibility. This file is automatically managed. Do not edit.
-- `.babelrc` - The contains the settings for Babel, which defines which browser versions to target. Babel is a javascript preprocessor that converts the modern ES6 javascript we are using into javascript that works across the listed browsers. Edit only if you want to change which browsers are being supported.
-- `.editorconfig` - editor settings
-- `.eslintignore` - similar to .gitignore, this lists folders and files which should be ignored by the ESLint code linter. A linter finds code that may or may not be wrong but is *likely* to be wrong. Think of that like compiler warnings. ESLint helps us write good code.
-- `.eslintrc.js` - Settings for ESLint, which runs automatically whenever source code is saved or built. ESLint helps find possible bugs. The settings are mostly standard and encourage good javascript style.
-- `.gitattributes' - makes sure that source files always have LF line endings
-- `.gitignore` - folders to ignore when checking into Git
-- `.postcssrc.js` - Do not edit. Vue uses settings in this file to process the CSS in Vue Component files.
-- `.prettierrc.js` - Settings for Prettier code style enforcer. Prettier runs on save in VS Code, making sure that things like line indentation, bracket placement, semicolons, etc, are always in exactly the same format across all files, no matter who wrote them. Eliminates fights about coding style. Do not edit.
+|File|Description|
+|---|---|
+|`package.json`|The main NPM config file. Just like Prospector, MyStreet uses NPM to manage all of the subcomponents. This file lists the available command line scripts such as `npm run dev` to build and start a local development server, for example. It also lists all the NPM libraries required to build MyStreet. Edit this file to add/modify NPM libraries or run scripts.|
+|`package-lock.json`| The libraries in NPM get updated constantly; this file lists the specific versions used to build MyStreet, so that rebuilding from scratch will pull the same (old) versions, ensuring reproducibility. This file is automatically managed. Do not edit.|
+|`.babelrc`|The contains the settings for Babel, which defines which browser versions to target. Babel is a javascript preprocessor that converts the modern ES6 javascript we are using into javascript that works across the listed browsers. Edit only if you want to change which browsers are being supported.|
+|`.editorconfig`|editor settings|
+|`.eslintignore`|similar to .gitignore, this lists folders and files which should be ignored by the ESLint code linter. A linter finds code that may or may not be wrong but is *likely* to be wrong. Think of that like compiler warnings. ESLint helps us write good code.|
+|`.eslintrc.js`|Settings for ESLint, which runs automatically whenever source code is saved or built. ESLint helps find possible bugs. The settings are mostly standard and encourage good javascript style.
+|`.gitattributes'| makes sure that source files always have LF line endings
+|`.gitignore`|folders to ignore when checking into Git
+|`.postcssrc.js`|Do not edit. Vue uses settings in this file to process the CSS in Vue Component files.
+|`.prettierrc.js`|Settings for Prettier code style enforcer. Prettier runs on save in VS Code, making sure that things like line indentation, bracket placement, semicolons, etc, are always in exactly the same format across all files, no matter who wrote them. Eliminates fights about coding style. Do not edit.
 
 ## Vue Component syntax
 
