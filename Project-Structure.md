@@ -3,7 +3,7 @@
 *Jump to:* [Vue components](#vue-component-syntax) - [Project folder structure](#project-folder-structure) - [Pug template language](#pug-template-language)
 
 ---
-MyStreetSF uses the [Vue CLI](https://cli.vuejs.org/) project build system, which drastically simplifies the dependency management and weird moving parts in the javascript ecosystem. 
+MyStreetSF uses the **[Vue CLI](https://cli.vuejs.org/)** project build system, which drastically simplifies the dependency management and weird moving parts in the javascript ecosystem. 
 
 Vue CLI provides automatic configuration of all of the build plumbing: webpack, postcss, babel, vue, linting, everything. It puts the configuration in several small `.config` files in the root of the project. Generally, once it is set up you don't need to change anything.
 
@@ -27,7 +27,7 @@ The root folder of the project contains config files for the following pieces of
 ---
 ## Vue Component syntax
 
-After Prospector I started using [Vue Components](https://vuejs.org/v2/guide/single-file-components.html) to help encapsulate code into digestible chunks. Vue components can then be mixed and matched, referencing each other, as if they are standard HTML elements. So you can write a VueButton which extends a button, and has special features, etc., and then use it in your other Vue components! It's cool.
+After Prospector I started using **[Vue Components](https://vuejs.org/v2/guide/single-file-components.html)** to help encapsulate code into digestible chunks. Vue components can then be mixed and matched, referencing each other, as if they are standard HTML elements. So you can write a VueButton which extends a button, and has special features, etc., and then use it in your other Vue components! It's cool.
 
 A Vue component is a file with the `.vue` extension, and each .vue file is a combination of three sections:
 
@@ -56,7 +56,7 @@ A Vue component is a file with the `.vue` extension, and each .vue file is a com
 ---
 ## Pug template language
 
-[Pug templates](https://www.npmjs.com/package/pug#syntax) are just another way to write HTML without all the ugly opening and closing braces. So for example,
+**[Pug templates](https://www.npmjs.com/package/pug#syntax)** are just another way to write HTML without all the ugly opening and closing braces. So for example,
 ```pug
 head
     title= pageTitle
