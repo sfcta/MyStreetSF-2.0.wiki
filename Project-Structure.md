@@ -19,6 +19,7 @@ The root folder of the project contains config files for the following pieces of
 |`.postcssrc.js`|Do not edit. Vue uses settings in this file to process the CSS in Vue Component files.
 |`.prettierrc.js`|Settings for Prettier code style enforcer. Prettier runs on save in VS Code, making sure that things like line indentation, bracket placement, semicolons, etc, are always in exactly the same format across all files, no matter who wrote them. Eliminates fights about coding style. Do not edit.
 
+---
 ## Vue Component syntax
 
 After Prospector I started using [Vue Components](https://vuejs.org/v2/guide/single-file-components.html) to help encapsulate code into digestible chunks. Vue components can then be mixed and matched, referencing each other, as if they are standard HTML elements. So you can write a VueButton which extends a button, and has special features, etc., and then use it in your other Vue components! It's cool.
@@ -29,6 +30,7 @@ A Vue component is a file with the `.vue` extension, and each .vue file is a com
   2. **Script** section. Here is written all of the javascript code that is part of this vue component.
   3. **Style** section. This contains all of the CSS for the Vue component. In general I write each style section with the configuration `<style scoped>` which means the styles are *encapsulated* in just this component -- they don't leak out into other Vue components. This is a life saver.
 
+---
 ## Project folder structure
 
 |File/Folder|Description|
@@ -46,6 +48,7 @@ A Vue component is a file with the `.vue` extension, and each .vue file is a com
   - **router/index.js** - defines the URL endpoints for the app; see <https://router.vuejs.org/>
   - **shared-store.js** - the main data object for the app. This contains the app "state" which is reflected in the UI. It contains the main source of "truth" in the app's data.
 
+---
 ## Pug template language
 
 [Pug templates](https://www.npmjs.com/package/pug#syntax) are just another way to write HTML without all the ugly opening and closing braces. So for example,
