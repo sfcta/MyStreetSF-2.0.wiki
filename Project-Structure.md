@@ -43,8 +43,8 @@ A Vue component is a file with the `.vue` extension, and each .vue file is a com
   - **assets**: static images, etc, that are bundled into the site
   - **components**: the individual Vue components for the site. The main code is in `MyStreet.vue` and `MyMap.vue`; and the other files are Vue components which support the site, such as the Search Widget, Citywide page, Map object, etc.
   - **main.js and App.vue** - the main entry points to the Vue app
-  - **router.js** - defines the URL endpoints for the app; see <https://router.vuejs.org/>
-
+  - **router/index.js** - defines the URL endpoints for the app; see <https://router.vuejs.org/>
+  - **shared-store.js** - the main data object for the app. This contains the app "state" which is reflected in the UI. It contains the main source of "truth" in the app's data.
 
 ## Pug template language
 
