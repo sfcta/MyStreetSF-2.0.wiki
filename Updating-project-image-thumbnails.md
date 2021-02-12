@@ -3,6 +3,7 @@ The citywide project thumbnails are not stored in the portal database, and there
 ## Set up your local computer before running the script
 
 1. [Set up a local copy of the site itself](https://github.com/sfcta/MyStreetSF-2.0/wiki/How-to-build-MyStreetSF) for editing.
+   - Take note of the local folder in which the code gets installed, you will need this later!
 
 2. Install the [GraphicsMagick](http://www.graphicsmagick.org/) command-line image editing tool. GM takes care of cropping, resizing, and saving each photo as a compressed JPEG image. There are a few different ways to install GM:
    - If you are using the "WSL" Windows Subsystem for Linux, type `sudo apt install graphicsmagick` and you're done.
@@ -11,21 +12,19 @@ The citywide project thumbnails are not stored in the portal database, and there
 
 3. Make sure you can run GM from the commandline; try typing `gm` to test. If it isn't found you need to add the GM binary folder to your system path. 
 
-4. In the project folder, edit the bash script in `scripts/crop-project-photos.sh` -- at the top of the file is a line with `SRC_FOLDER` which must be changed to point to your source folder path that contains the full-size images. Note that this is a BASH script, not a Windows batch file, so it is expecting Unix-style paths.
-   - For example, if my images are all in `C:\Users\Billy\Desktop\images` then I change the line to
-     - `SRC_FOLDER=/c/Users/Billy/Desktop/images`
-
-With that edit completed, you should now be able to run the script.
+4. Make sure you have [NodeJS](https://nodejs.org/en/download/) installed as well
 
 ## Running the image cropping script
 
 1. Open up Bash terminal. On regular Windows the easiest way to get there is to run `Git Bash` from your start menu, assuming that you installed Git for Windows. On WSL and on Mac, you are already at a bash prompt when you open a Terminal/WSL window.
 
-2. cd into the SCRIPT subfolder of your local MyStreet copy -- for me this is 
-   - `cd ~/MyStreetSF-2.0/scripts`
+2. Take note of the folder on your computer containing all of the updated thumbnails: perhaps `/Users/billy/Desktop/all-thumbnails`
 
-3. Run the script! In just a few seconds, this should store all the new thumbnails in `~/MyStreetSF-2.0/project-thumbnails`
-   - `./crop-project-photos.sh`
+3. cd into the SCRIPT subfolder of your local MyStreet copy -- for me this is 
+   - `cd /Users/billy/git/MyStreetSF-2.0/scripts`
+
+4. Run the script! In just a few seconds, this should store all the new thumbnails in your git folder, e.g. `~/git/MyStreetSF-2.0/static/project-thumbnails`
+   - `bash crop-project-photos.sh /path/to/local/thumbnail/images/`
 
 4. Review your changes locally at http:localhost:8080  -- if you quit the dev server, restart it with `npm run dev` first.
 
@@ -45,8 +44,4 @@ With that edit completed, you should now be able to run the script.
    ```
 
 That was fun!
-
-
-
-
 
