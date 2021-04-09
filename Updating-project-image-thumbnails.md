@@ -40,6 +40,7 @@ The citywide project thumbnails are not stored in the portal database, and there
    ```bash
    npm run build
    git add --force docs
+   git commit -m "push to live"
    git push
    ```
 
